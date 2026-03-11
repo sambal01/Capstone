@@ -1,0 +1,309 @@
+﻿ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinic Monitoring System | Colegio de Montalban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="appRoot">
+    <section id="landingScreen" class="landing-screen">
+      <span class="float-med med1">&#128138;</span>
+      <span class="float-med med2">&#128137;</span>
+      <span class="float-med med3">&#129514;</span>
+      <span class="float-med med4">&#129658;</span>
+      <span class="float-med med5">&#129532;</span>
+      <span class="float-med med6">&#129515;</span>
+      <header class="landing-nav">
+        <div class="landing-brand">
+          <img class="landing-brand-logo" src="./cdmlogo.jpg" alt="CDM logo" />
+          <span class="landing-brand-name">HealthClinic</span>
+        </div>
+        <div class="landing-nav-right">
+          <button type="button" class="landing-about-trigger" data-action="open-about">About us &#9662;</button>
+        </div>
+      </header>
+
+      <div class="landing-hero">
+        <h1>
+          <span class="landing-title-main">Clinic Monitoring For Under Observation Patients With</span>
+          <span class="landing-title-sub">Auto-Generating Medical Record System In Colegio De Montalban</span>
+        </h1>
+        <button type="button" class="btn landing-main-cta" data-action="open-login">Get Started &#10140;</button>
+      </div>
+      <section id="aboutSection" class="landing-about-section" aria-hidden="true">
+        <div class="landing-about-backdrop" data-action="close-about"></div>
+        <div class="landing-about-shell" role="dialog" aria-modal="true" aria-labelledby="aboutSectionTitle">
+          <button type="button" class="icon-btn landing-about-close" data-action="close-about" aria-label="Close About section">&#10006;</button>
+          <div class="landing-about-grid">
+            <article class="landing-about-card about-system-card">
+              <p class="about-kicker">ABOUT US</p>
+              <h2 id="aboutSectionTitle"><strong>Clinic monitoring for admitted patient with auto generating medical record system in colegio de montalban</strong></h2>
+              <p class="about-body">
+                We built this Clinic System to help the school clinic manage admitted patients, track treatment and observation, monitor medicine stocks, and generate medical slips automatically. The goal is to reduce manual paperwork, improve accuracy, and speed up clinic operations for Admin and Clinic Staff.
+              </p>
+              <div class="about-chip-list">
+                <span class="about-chip">Patient Monitoring</span>
+                <span class="about-chip">Auto Medical Slips</span>
+                <span class="about-chip">Inventory Tracking</span>
+              </div>
+            </article>
+
+            <article class="landing-about-card about-dev-card">
+              <button type="button" class="dev-photo-button" data-action="open-skills-modal" aria-label="Open developer skills">
+                <span class="dev-photo-ring">
+                  <span class="dev-photo-fallback">DEV</span>
+                  <img
+                    class="dev-photo"
+                    src="./developer.jpg"
+                    alt="Developer profile photo"
+                    loading="lazy"
+                    onerror="this.style.display='none';"
+                  />
+                </span>
+              </button>
+              <h3>Fredilito E. Sambal</h3>
+              <p class="dev-role">The Programmer</p>
+              <div class="dev-stack-badges">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+              <p class="dev-hint">Click photo to view all skills.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skillsModal" class="skills-modal" aria-hidden="true">
+        <div class="skills-modal-backdrop" data-action="close-skills-modal"></div>
+        <div class="skills-modal-panel" role="dialog" aria-modal="true" aria-labelledby="skillsModalTitle">
+          <header class="skills-modal-header">
+            <h3 id="skillsModalTitle">Full-Stack Developer Skills</h3>
+            <button type="button" class="icon-btn" data-action="close-skills-modal" aria-label="Close skills modal">&#10006;</button>
+          </header>
+          <div class="skills-modal-body">
+            <section class="skills-section">
+              <h4>Skill Overview</h4>
+              <div class="skill-meter-list">
+                <div class="skill-meter-item">
+                  <div class="skill-meter-head"><span>Frontend: HTML, CSS, JavaScript</span><span>95%</span></div>
+                  <div class="skill-meter-bar"><span style="width:95%"></span></div>
+                </div>
+                <div class="skill-meter-item">
+                  <div class="skill-meter-head"><span>Backend: PHP</span><span>90%</span></div>
+                  <div class="skill-meter-bar"><span style="width:90%"></span></div>
+                </div>
+                <div class="skill-meter-item">
+                  <div class="skill-meter-head"><span>Database: MySQL</span><span>92%</span></div>
+                  <div class="skill-meter-bar"><span style="width:92%"></span></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="skills-section">
+              <h4>Tools and Abilities</h4>
+              <div class="ability-grid">
+                <div class="ability-card">Responsive UI layouts</div>
+                <div class="ability-card">Form validation and UI feedback</div>
+                <div class="ability-card">CRUD for patients and inventory</div>
+                <div class="ability-card">Authentication for Admin and Staff</div>
+                <div class="ability-card">Report generation and printable medical slips</div>
+              </div>
+            </section>
+
+            <section class="skills-section">
+              <h4>Tech Stack Used in This System</h4>
+              <div class="tech-stack-badges">
+                <span class="tech-badge">Frontend: HTML / CSS / JavaScript</span>
+                <span class="tech-badge">Backend: PHP</span>
+                <span class="tech-badge">Database: MySQL</span>
+              </div>
+            </section>
+          </div>
+          <footer class="skills-modal-footer">
+            <button type="button" class="btn btn-outline" data-action="close-skills-modal">Close</button>
+            <button type="button" class="btn btn-primary" data-action="view-projects">View Projects</button>
+          </footer>
+        </div>
+      </section>
+    </section>
+
+    <section id="loginScreen" class="login-screen hidden">
+      <div class="login-overlay"></div>
+      <button type="button" class="login-home-btn" data-action="open-landing">&#8962; Home</button>
+      <div class="login-card">
+        <div class="school-brand premium-brand">
+          <img
+            class="school-logo"
+            src="./cdmlogo.jpg"
+            alt="Colegio de Montalban logo"
+          />
+          <h1>Colegio de Montalban<br />Clinic System</h1>
+          <p class="portal-label">Nurse Staff &amp; Admin</p>
+          <p class="portal-sub">Secure access for clinic personnel</p>
+        </div>
+        <form id="loginForm" novalidate>
+          <div class="field-group login-field-group">
+            <label for="email">Email</label>
+            <div class="input-shell">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3.5" y="6" width="17" height="12" rx="2.6" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M4.8 7.7L12 13l7.2-5.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <input id="email" name="email" type="email" placeholder="your.email@cdm.edu.ph" required />
+            </div>
+          </div>
+          <div class="field-group login-field-group">
+            <label for="password">Password</label>
+            <div class="input-shell">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="5.2" y="10.2" width="13.6" height="9.2" rx="2.2" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8.3 10.2V8.2a3.7 3.7 0 0 1 7.4 0v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <input id="password" name="password" type="password" placeholder="Enter password" required />
+              <button type="button" id="passwordToggle" class="password-toggle" aria-label="Show password">
+                <span class="icon-open" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.7" />
+                  </svg>
+                </span>
+                <span class="icon-slash" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M3 3l18 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                    <path d="M9.5 5.5A9.8 9.8 0 0 1 12 5c6.5 0 10 7 10 7a18.1 18.1 0 0 1-4.3 4.9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M6.2 8.3C3.7 10.1 2 12 2 12s3.5 7 10 7c1.4 0 2.7-.3 3.8-.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M9.9 9.9a3.2 3.2 0 0 0 4.2 4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="login-row login-meta-row">
+            <label class="remember-option">
+              <input type="checkbox" id="rememberMe" />
+              <span>Remember Me</span>
+            </label>
+          </div>
+          <button type="submit" class="btn login-submit">Sign In</button>
+          <p id="loginError" class="error-text hidden"></p>
+          <div class="demo-box">
+            <p class="helper-title">Demo Credentials for Testing</p>
+            <div class="demo-cred-row">
+              <span class="role-chip admin-chip">Nurse/Staff:</span>
+              <span class="cred-text">dianne.f@clinic.local / password123</span>
+            </div>
+            <div class="demo-cred-row">
+              <span class="role-chip staff-chip">Clinic Admin:</span>
+              <span class="cred-text">alice.cdm@clinic.local / password123</span>
+            </div>
+          </div>
+        </form>
+      </div>
+      <p class="login-copyright">&copy; 2026 Colegio de Montalban</p>
+    </section>
+
+    <section id="appShell" class="app-shell hidden">
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+          <div class="sidebar-brand">
+            <img class="sidebar-logo" src="./cdmlogo.jpg" alt="Colegio de Montalban logo" />
+            <h2>Clinic System</h2>
+          </div>
+          <button id="mobileNavClose" class="icon-btn mobile-only" aria-label="Close menu">&#10006;</button>
+        </div>
+        <nav>
+          <ul id="navMenu" class="nav-menu"></ul>
+        </nav>
+      </aside>
+
+      <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button id="mobileNavOpen" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+            <h2 id="pageTitle">Dashboard</h2>
+          </div>
+          <div class="topbar-right">
+            <div id="clockDisplay" class="clock-display"></div>
+            <button id="notificationBtn" class="icon-btn" aria-label="Notifications">
+              <span class="notif-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2c-3 0-5.4 2.4-5.4 5.4v3.2c0 1.2-.4 2.3-1.2 3.1l-1 1c-.4.4-.1 1.1.5 1.1h14.2c.6 0 .9-.7.5-1.1l-1-1c-.8-.8-1.2-1.9-1.2-3.1V7.4C17.4 4.4 15 2 12 2z" fill="currentColor"/>
+                  <ellipse cx="12" cy="18.9" rx="2.2" ry="1.9" fill="currentColor"/>
+                </svg>
+              </span>
+            </button>
+            <div class="profile-chip">
+              <button id="profileMenuBtn" class="profile-menu-btn" aria-haspopup="true" aria-expanded="false">
+                <img class="profile-avatar" src="./user-avatar.svg" alt="User avatar" />
+                <span class="profile-info">
+                  <span id="currentUserName">Staff Account</span>
+                  <small id="currentUserRole">Nurse/Staff</small>
+                </span>
+                <span class="profile-caret">&#9662;</span>
+              </button>
+              <div id="profileMenu" class="profile-menu hidden" role="menu" aria-label="Account menu">
+                <div class="profile-menu-header">
+                  <img class="profile-avatar profile-menu-avatar" src="./user-avatar.svg" alt="User avatar" />
+                  <div class="profile-menu-user">
+                    <span id="profileMenuName">Staff Account</span>
+                  </div>
+                </div>
+                <button class="profile-menu-item" data-action="add-photo" role="menuitem">
+                  <span class="menu-icon menu-icon-camera" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <rect x="3.2" y="7.2" width="17.6" height="12.6" rx="2.4" stroke="currentColor" stroke-width="1.9" />
+                      <path d="M8.2 7.2l1.3-2h5l1.3 2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle cx="12" cy="13.5" r="3.9" stroke="currentColor" stroke-width="1.9" />
+                      <circle cx="12" cy="13.5" r="1.3" fill="currentColor" />
+                    </svg>
+                  </span>
+                  <span>Add Photo</span>
+                </button>
+                <button class="profile-menu-item" data-action="goto" data-page="settings" role="menuitem">
+                  <span class="menu-icon">&#9881;</span> Settings
+                </button>
+                <button id="logoutBtn" class="profile-menu-item danger" data-action="logout" role="menuitem">
+                  <span class="menu-icon menu-icon-logout" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M10 4H6.8A2.8 2.8 0 0 0 4 6.8v10.4A2.8 2.8 0 0 0 6.8 20H10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M12 8l7 4-7 4v-2.8H8.8v-2.4H12V8Z" fill="currentColor" />
+                    </svg>
+                  </span>
+                  Logout
+                </button>
+              </div>
+            </div>
+          </div>
+        </header>
+        <input id="profilePhotoInput" class="hidden" type="file" accept="image/*" />
+        <section id="pageContent" class="page-content">
+          <div class="loading-state">Loading data...</div>
+        </section>
+      </main>
+    </section>
+  </div>
+
+  <div id="modalRoot" class="modal-root hidden"></div>
+  <div id="toastRoot" class="toast-root"></div>
+</body>
+</html>
+
